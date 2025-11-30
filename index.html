@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BHRM Timetable - Modern</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: #f5f8ff;
+        padding: 20px;
+    }
+
+    h2, h3 {
+        text-align: center;
+        margin: 0;
+    }
+
+    h2 {
+        color: #1a237e;
+        font-size: 28px;
+    }
+
+    h3 {
+        color: #37474f;
+        margin-top: 5px;
+        font-size: 19px;
+    }
+
+    .timetable-container {
+        max-width: 1100px;
+        margin: 25px auto;
+        display: grid;
+        gap: 18px;
+    }
+
+    .card {
+        background: white;
+        padding: 18px;
+        border-radius: 16px;
+        box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        row-gap: 6px;
+        border-left: 10px solid #4a90e2;
+        transition: transform 0.25s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-4px);
+    }
+
+    .card:nth-child(3n+1) { border-color: #ff7043; }
+    .card:nth-child(3n+2) { border-color: #66bb6a; }
+    .card:nth-child(3n+3) { border-color: #42a5f5; }
+
+    .label {
+        font-weight: 600;
+        color: #333;
+    }
+
+    .value {
+        color: #555;
+    }
+
+    @media (max-width: 600px) {
+        .card {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<h2>BACHELOR OF HUMAN RESOURCE MANAGEMENT</h2>
+<h3>Year 1 Semester 1 — Group J Timetable</h3>
+
+<div class="timetable-container">
+
+    <div class="card">
+        <div class="label">Code:</div><div class="value">HEH 2101</div>
+        <div class="label">Unit:</div><div class="value">Fundamentals of Accounting</div>
+        <div class="label">Day:</div><div class="value">Wednesday</div>
+        <div class="label">Time:</div><div class="value">4:00PM – 7:00PM</div>
+        <div class="label">Venue:</div><div class="value">HRD 107</div>
+        <div class="label">Lecturer:</div><div class="value">D. Gwaya</div>
+    </div>
+
+    <div class="card">
+        <div class="label">Code:</div><div class="value">HBC 2110</div>
+        <div class="label">Unit:</div><div class="value">MM1</div>
+        <div class="label">Day:</div><div class="value">Wednesday</div>
+        <div class="label">Time:</div><div class="value">7:00AM – 10:00AM</div>
+        <div class="label">Venue:</div><div class="value">HRD 107</div>
+        <div class="label">Lecturer:</div><div class="value">Prof. Okello</div>
+    </div>
+
+    <div class="card">
+        <div class="label">Code:</div><div class="value">HPS 2110</div>
+        <div class="label">Unit:</div><div class="value">Marketing</div>
+        <div class="label">Day:</div><div class="value">Wednesday</div>
+        <div class="label">Time:</div><div class="value">10:00AM – 1:00PM</div>
+        <div class="label">Venue:</div><div class="value">L/H</div>
+        <div class="label">Lecturer:</div><div class="value">Dr. D. Mbugua</div>
+    </div>
+
+    <div class="card">
+        <div class="label">Code:</div><div class="value">HPS 2206</div>
+        <div class="label">Unit:</div><div class="value">Management</div>
+        <div class="label">Day:</div><div class="value">Monday</div>
+        <div class="label">Time:</div><div class="value">4:00PM – 7:00PM</div>
+        <div class="label">Venue:</div><div class="value">HRD 103</div>
+        <div class="label">Lecturer:</div><div class="value">P. Keya</div>
+    </div>
+
+    <div class="card">
+        <div class="label">Code:</div><div class="value">HPS 2114</div>
+        <div class="label">Unit:</div><div class="value">Microeconomics</div>
+        <div class="label">Day:</div><div class="value">Thursday</div>
+        <div class="label">Time:</div><div class="value">10:00AM – 1:00PM</div>
+        <div class="label">Venue:</div><div class="value">HRD 204</div>
+        <div class="label">Lecturer:</div><div class="value">Dr. Rosana</div>
+    </div>
+
+    <div class="card">
+        <div class="label">Code:</div><div class="value">SZL 2111</div>
+        <div class="label">Unit:</div><div class="value">HIV/AIDS</div>
+        <div class="label">Day:</div><div class="value">Online</div>
+        <div class="label">Time:</div><div class="value">Online</div>
+        <div class="label">Venue:</div><div class="value">Online</div>
+        <div class="label">Lecturer:</div><div class="value">-</div>
+    </div>
+
+    <div class="card">
+        <div class="label">Code:</div><div class="value">CILS 2101</div>
+        <div class="label">Unit:</div><div class="value">Communication Skills</div>
+        <div class="label">Day:</div><div class="value">Online</div>
+        <div class="label">Time:</div><div class="value">Online</div>
+        <div class="label">Venue:</div><div class="value">Online</div>
+        <div class="label">Lecturer:</div><div class="value">-</div>
+    </div>
+
+</div>
+
+</body>
+</html>
